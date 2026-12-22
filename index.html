@@ -39,10 +39,28 @@ input{width:100%;min-height:48px;font-size:18px;border:2px solid var(--line);bor
 .foot{position:fixed;inset:auto 0 0;background:var(--bg);padding:10px 16px 14px;z-index:2}.foot div{max-width:528px;margin:auto;display:grid;grid-template-columns:auto 1fr;gap:10px}.foot div>button:first-child{border-radius:18px}
 .open input::placeholder{font-size:14px;font-weight:500}.said.stop{background:#c22d12;color:#fff;font-size:19px}
 .mail{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:center;width:100%;text-align:start;margin-top:8px;min-height:60px}.mail i{width:30px;height:30px;border-radius:9px;border:2px solid var(--ink);display:grid;place-items:center;font-style:normal;font-weight:700}.mail.yes i{background:var(--sun);color:var(--dark);border-color:var(--dark)}.mail span{direction:ltr;text-align:right;overflow-wrap:anywhere;font-weight:500}.mail small{display:block;direction:rtl;font-weight:400;color:var(--mute)}.mail:disabled{opacity:1}.addm{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin:12px 0}.addm input{direction:ltr;text-align:left}
+/* מסך מנהל */
+:root{--bar:light-dark(#2a78d6,#3987e5);--track:light-dark(#e4e2ea,#3a3150)}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}.tabs button{flex:1 0 auto;padding:6px 12px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}.tiles div{background:var(--card);border-radius:16px;padding:12px 14px;display:grid}.tiles span{font-weight:500}.tiles b{font-size:32px;line-height:1.15}.tiles small{color:var(--mute);font-size:14px}
+.brow{display:flex;gap:12px;align-items:center;width:100%;background:var(--card);border:0;border-radius:14px;padding:12px 14px;margin-top:6px;text-align:start}.brow>b{font:400 23px "Secular One",sans-serif;flex:0 0 32px}.brow>span{flex:1;display:grid;gap:5px}.brow small{color:var(--mute);font-size:14px}.bl{display:flex;justify-content:space-between;gap:10px;font-weight:500}.bl span:last-child:not(:first-child){flex:none}
+.bar{height:8px;border-radius:4px;background:var(--track);overflow:hidden}.bar i{display:block;height:100%;background:var(--bar);border-radius:4px 0 0 4px}
+.tb{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px;font-variant-numeric:tabular-nums}.tb th,.tb td{text-align:start;padding:9px 4px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.tb th{color:var(--mute);font-weight:500}.tb.bars td:nth-child(2){width:60%}
+/* צעדים בציורים */
+.art{display:block;width:min(100%,300px);margin:0 auto 12px;fill:none;stroke:var(--ink);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}.art .f{fill:var(--sun);stroke:#1d1430}.art .a{stroke:var(--hot);stroke-width:5}.art text{fill:#1d1430;stroke:none;font:400 20px "Secular One",sans-serif;text-anchor:middle}
+.path{display:flex;gap:8px;justify-content:center;margin-bottom:14px}.path span{width:34px;height:34px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;color:var(--mute);font-weight:700}.path .was{background:var(--ink);color:var(--bg);border-color:var(--ink)}.path .here{background:var(--sun);color:var(--dark);border-color:var(--dark);transform:scale(1.15)}
+.pad>h2{font-size:28px;margin-bottom:8px}.shot.huge{min-height:110px;font-size:32px}.pad .shot{margin-top:0}
+.open button{display:grid;justify-items:center;gap:2px;min-height:76px;align-content:center}.lvl{width:38px;height:40px;fill:none;stroke:currentColor;stroke-width:3;stroke-linejoin:round}.lvl .f{fill:var(--sun);stroke:none}
+.how li{grid-template-columns:110px 1fr!important}.how li::before{display:none!important}.how .art{width:110px;margin:0}
+:root[lang=ar] :is(h1,h2,.big,.go,.shot,.toast){font-weight:700;line-height:1.25}
+.slim{padding:8px 16px 12px;border-radius:0 0 22px 22px}.slim .row,.slim .hear{margin-bottom:4px}.slim .tube{grid-template-columns:minmax(0,1fr) 64px}.slim .pic{height:64px;border-radius:12px}.slim .tube>div:first-child{display:flex;align-items:center;gap:14px}.slim .no{font-size:54px}.slim .nm{margin:0;font-size:21px}.slim .sku{display:none}.slim+.pad{padding-top:10px}.slim+.pad .path{margin-bottom:8px}.slim+.pad>.art{width:120px;margin-bottom:4px}.slim+.pad>p{margin-bottom:0}
+/* קול */
+.hear{display:flex;gap:8px;margin-bottom:10px}.hear button{display:flex;align-items:center;gap:8px;font-weight:700}.hear button:first-child{flex:1;justify-content:center;font-size:19px}.hear svg{width:26px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+.opt span{direction:rtl!important}
 /* שכבות */
 .sheet{position:fixed;inset:0;background:#0d0818b8;display:grid;align-items:end;z-index:5}.sheet>div{background:var(--bg);border-radius:28px 28px 0 0;padding:22px 16px 26px;max-height:90vh;overflow:auto;max-width:560px;width:100%;margin:auto auto 0}
 .months{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0}.months button{padding:4px}
-.toast{position:fixed;inset:auto 14px 104px;max-width:532px;margin:auto;background:var(--dark);color:#fff;border-radius:18px;padding:16px;text-align:center;z-index:9;font:400 20px "Secular One",Heebo,sans-serif;pointer-events:none;animation:pop .35s}
+.toast{position:fixed;inset:12px 14px auto;max-width:532px;margin:auto;background:var(--dark);color:#fff;border-radius:18px;padding:16px;text-align:center;z-index:9;font:400 20px "Secular One",Heebo,sans-serif;pointer-events:none;animation:pop .35s}
 @keyframes pop{from{transform:scale(.7) rotate(-3deg)}}
 .party{position:fixed;inset:0;background:var(--sun);color:var(--dark);z-index:6;display:grid;place-content:center;justify-items:center;text-align:center;padding:26px;overflow:hidden}.party .big{font-size:120px;line-height:.9}.party h2{font-size:34px;margin:10px 0}.party p{font-size:20px;max-width:18em}
 .party s{position:absolute;top:-30px;width:12px;height:26px;border-radius:0 0 7px 7px;animation:fall 2.6s linear infinite}@keyframes fall{to{transform:translateY(112vh) rotate(700deg)}}
@@ -107,60 +125,229 @@ async function flush(){
   while(queue.length){
     try{await call('apiSave',pin,queue[0]);queue.shift();store.set('queue',queue);netBad=false;net()}
     catch(e){const m=String(e&&e.message||e);
+      if(/PIN/.test(m)){busy=false;show('pin');return toast('הקוד הוחלף. מה שספרת שמור, הקלד את הקוד החדש')}
       if(/נסגרה|לא תקינ|לא מוכרת|לא נשמרה/.test(m)){queue.shift();store.set('queue',queue);toast('שמירה נדחתה: '+m.replace(/^.*?Error: /,''));continue}
       netBad=true;setTimeout(flush,6000);break}
   }
   busy=false;net()}
-function net(){const n=$('#net');if(n)n.textContent=queue.length?`${netBad?'אין קשר. ':''}${queue.length} ממתינים לשמירה`:'נשמר ✓'}
+function net(){const n=$('#net');if(n)n.textContent=T(queue.length?`${netBad?'אין קשר. ':''}${queue.length} ממתינים לשמירה`:'נשמר ✓')}
 addEventListener('online',flush);
-function toast(t){document.querySelectorAll('.toast').forEach(x=>x.remove());const d=document.createElement('div');d.className='toast';d.setAttribute('role','status');d.textContent=t;document.body.append(d);setTimeout(()=>d.remove(),2300)}
+function toast(t,quiet){if(auto&&!quiet)speak(t,1);document.querySelectorAll('.toast').forEach(x=>x.remove());const d=document.createElement('div');d.className='toast';d.setAttribute('role','status');d.textContent=T(t);document.body.append(d);setTimeout(()=>d.remove(),3800)}
 const tube=n=>D.tubes.find(t=>t.n===n),doneN=()=>D.tubes.filter(t=>D.done[t.n]).length;
 const next=n=>(D.tubes.find(t=>t.n>n&&!D.done[t.n])||D.tubes.find(t=>!D.done[t.n])||{}).n;
 const sum=(rows,p)=>rows.reduce((a,l)=>a+(l.packs||0)*p+(l.loose||0),0);
 const pic=n=>`<div class="pic" style="background-image:url(data:image/webp;base64,${PIC[n]})"></div>`;
 const rack=(at='n')=>`<div class="rack">${D.tubes.map(t=>{const k=!!D.done[t.n];return`<button data-${at}="${t.n}" class="${k?'ok':D.round&&t.n===next(0)?'now':''}" style="--c:${col(t.n)};--k:${txt(t.n)}" aria-label="מבחנה ${t.n}, ${esc(t.fund)} ${esc(t.color)}${k?', נספרה':''}"><i></i><b>${t.n}</b></button>`}).join('')}</div>`;
 
-function show(v){over.innerHTML='';app.innerHTML=views[v]();net();scrollTo(0,0)}
+/* ---------- ערבית. מתרגמים רק את מה שמוצג ומוקרא. מה שנשמר ונשלח נשאר בעברית ---------- */
+let lang=store.get('lang','he');
+const AR={
+'שעת מבחן':'جرد الأنابيب','ספירת המבחנות של המחסן':'جرد أنابيب المخزن','טוען…':'جارٍ التحميل…','קוד כניסה':'رمز الدخول','מקלידים פעם אחת בטלפון הזה':'تكتبه مرة واحدة على هذا الهاتف','כניסה':'دخول',
+'מי במשמרת?':'من في الوردية؟','השם נרשם ליד כל מבחנה שספרת':'يُسجَّل اسمك بجانب كل أنبوب تعدّه','החלף':'تبديل','נשמר ✓':'تم الحفظ ✓',
+'הכול נספר':'تم عدّ كل شيء','נשאר רק לסיים':'بقي فقط الإنهاء','הכול מוכן':'كل شيء جاهز','מתחילים ממבחנה 1':'نبدأ من الأنبوب 1','הספירה הראשונה באפליקציה':'أول جرد في التطبيق','הגיע הזמן לספור':'حان وقت الجرد',
+'לסיים ולשלוח':'إنهاء وإرسال','יאללה, סופרים':'يلا، نبدأ العدّ','הגיעה סחורה':'وصلت بضاعة','איך עושים את זה?':'كيف نفعل ذلك؟','מיילים':'البريد الإلكتروني','מסך מנהל':'شاشة المدير','אפשר לעצור בכל רגע':'يمكن التوقف في أي لحظة','מישהו אחר יכול להמשיך מאותה נקודה':'يمكن لشخص آخر المتابعة من النقطة نفسها',
+'→ לסטנד':'→ الرئيسية','→ חזרה':'→ رجوع','סחורה חדשה':'بضاعة جديدة','סופרים רק את המדף הזה':'نعدّ هذا الرف فقط',
+'הוצא את כל האריזות מהמדף':'أخرج كل العلب من الرف','גם את אלה שמאחור':'حتى العلب التي في الخلف','הוצאתי':'أخرجتها','המדף ריק':'الرف فارغ',
+'צלם את התוויות':'صوّر الملصقات','ישר ומקרוב':'بشكل مستقيم ومن قريب','לצלם':'تصوير','לצלם עוד':'تصوير المزيد','בלי צילום, לרשום ביד':'بدون تصوير، أسجّل يدويًا','צלם את האריזות':'صوّر العلب','רגע, קורא…':'لحظة، جارٍ القراءة…','רגע, קורא את הצילום':'لحظة، جارٍ قراءة الصورة',
+'כמה חבילות סגורות?':'كم علبة مغلقة؟','+ תאריך אחר':'+ تاريخ آخر','+ בחר תאריך':'+ اختر تاريخًا','הלאה':'التالي','עוד חבילה':'علبة إضافية','פחות חבילה':'علبة أقل','קודם בחר תאריך':'اختر تاريخًا أولًا',
+'פג! להוציא מהמדף':'منتهية! أخرجها من الرف','פג החודש':'تنتهي هذا الشهر','קצר. שים קדימה':'قريبة الانتهاء. ضعها في الأمام','תוקף טוב':'صلاحية جيدة',
+'יש חבילה פתוחה?':'هل توجد علبة مفتوحة؟','סמן כמה נשאר בה':'حدّد كم بقي فيها','אין? פשוט לשמור':'لا توجد؟ احفظ فقط','אין?':'لا توجد؟','פשוט לשמור':'احفظ فقط','מספר':'عدد','בודדות, מספר מדויק':'العدد الدقيق للحبات','שמור':'حفظ','שמור, הבאה!':'حفظ، التالي!','עכשיו:':'الآن:','הגיעו:':'وصل:','רבע':'ربع','חצי':'نصف','שלושה רבעים':'ثلاثة أرباع',
+'איזו מבחנה הגיעה?':'أي أنبوب وصل؟','בוחרים מבחנה, מצלמים או רושמים, ומסדרים מישן לחדש':'نختار الأنبوب، نصوّر أو نسجّل، ونرتّب من الأقدم إلى الأحدث',
+'מי מקבל את ההמלצה בסוף הספירה':'من يستلم التوصية في نهاية الجرد','מקבל תמיד':'يستلم دائمًا','רק כשבוחרים אותו':'فقط عند اختياره','רק כשבוחרים':'فقط عند الاختيار','שיקבל תמיד':'يستلم دائمًا','מחק':'حذف','להוסיף מייל':'إضافة بريد إلكتروني','הוסף':'إضافة','מייל חדש':'بريد جديد','מייל נוסף':'بريد إضافي',
+'כל אחד יכול להוסיף מייל':'يمكن لأي شخص إضافة بريد','לשנות מי מקבל תמיד, או למחוק, אפשר רק עם קוד מנהל':'تغيير من يستلم دائمًا، أو الحذف، فقط برمز المدير','כשמגיע הזמן לספור, כל מי שברשימה מקבל תזכורת במייל':'عندما يحين وقت الجرد، يصل تذكير بالبريد لكل من في القائمة','לשלוח שוב את ההמלצה האחרונה':'إعادة إرسال آخر توصية',
+'בדיקת פתע':'فحص مفاجئ','רגע לפני הסוף, ספור שוב רק את זו':'قبل النهاية بقليل، عدّ هذا فقط مرة أخرى','בלי להציץ':'دون النظر إلى العدد السابق','כמה יחידות יש בסך הכול?':'كم المجموع بالحبات؟','סך הכול יחידות':'مجموع الحبات','בדוק אותי':'تحقّق',
+'המייל לא יצא, אבל הכול שמור':'لم يُرسل البريد، لكن كل شيء محفوظ','אפשר לשלוח שוב ממסך המיילים':'يمكن الإرسال مرة أخرى من شاشة البريد','שים תזכורת לספירה הבאה':'ضع تذكيرًا للجرد القادم','הוסף ליומן':'أضف إلى التقويم','היומן יזכיר יום לפני, וגם ביום עצמו':'سيذكّرك التقويم قبل يوم، وفي اليوم نفسه أيضًا','ביומן צריך ללחוץ על שמירה':'في التقويم يجب الضغط على حفظ','זו המלצה בלבד':'هذه توصية فقط','שום דבר לא הוזמן':'لم يُطلب أي شيء','דחוף':'عاجل','אין מה להזמין':'لا يوجد ما يُطلب','למסך הראשי':'إلى الشاشة الرئيسية','ספירת מבחנות':'جرد الأنابيب',
+'השמע':'استمع','עצור':'توقّف','שפה וקול':'اللغة والصوت','צליל בכל לחיצה':'صوت عند كل ضغطة','להקריא לבד בכל מסך':'قراءة تلقائية في كل شاشة','בלי ללחוץ על השמע':'دون الضغط على استمع','סגור':'إغلاق','ביטול':'إلغاء','אישור':'موافقة','קוד מנהל':'رمز المدير',
+'הסחורה נרשמה':'تم تسجيل البضاعة','רגע לפני הבאה':'لحظة قبل التالي','מה שפג קודם עומד ראשון, כדי שייצא ראשון':'ما تنتهي صلاحيته أولًا يوضع في الأمام، ليخرج أولًا','מקדימה':'في الأمام','אחריו':'بعده','הכי מאחור':'في الخلف تمامًا','סידרתי':'رتّبتها','מסודר':'تم الترتيب','תודה':'شكرًا','ממשיכים':'نتابع',
+'רגע, בוא נוודא':'لحظة، لنتأكد','בדקת גם מאחור?':'هل فحصت الخلف أيضًا؟','הגיעה סחורה, או שמשהו נספר פעמיים?':'هل وصلت بضاعة، أم عُدّ شيء مرتين؟','אבדוק שוב':'سأفحص مرة أخرى','בדקתי, זה נכון':'فحصت، هذا صحيح',
+'למי לשלוח את ההמלצה?':'لمن نرسل التوصية؟','מקבל תמיד, לתיעוד':'يستلم دائمًا، للتوثيق','יקבל גם':'سيستلم أيضًا','לחץ כדי לצרף':'اضغط للإضافة','שלח':'إرسال','עוד לא':'ليس بعد',
+'כך סופרים כל מבחנה':'هكذا نعدّ كل أنبوب','מוציאים הכול מהמדף':'نخرج كل شيء من الرف','מצלמים את התוויות':'نصوّر الملصقات','בודקים כמה חבילות סגורות':'نفحص كم علبة مغلقة','מסמנים כמה נשאר בפתוחה':'نحدّد كم بقي في المفتوحة','מחזירים: מה שפג קודם, מקדימה':'نعيدها: ما ينتهي أولًا في الأمام','טעית? לוחצים על המבחנה בסטנד ומתקנים':'أخطأت؟ اضغط على الأنبوب في الشاشة الرئيسية وصحّح','טעית?':'أخطأت؟','לוחצים על המבחנה בסטנד ומתקנים':'اضغط على الأنبوب في الشاشة الرئيسية وصحّح','הבנתי, קדימה':'فهمت، هيا',
+'הצילום לא נקרא':'لم تُقرأ الصورة','צלם שוב, או רשום ביד':'صوّر مرة أخرى، أو سجّل يدويًا','לא רואים ברקוד':'لا يظهر الباركود','צלם שוב מקרוב, או רשום ביד':'صوّر مرة أخرى من قريب، أو سجّل يدويًا','יש פתוחה?':'هل توجد مفتوحة؟','הורד אותה מכאן':'أنقصها من هنا','נרשום אותה בצעד הבא':'سنسجّلها في الخطوة التالية','בתווית הזאת התאריך לא בברקוד':'في هذا الملصق التاريخ ليس في الباركود','מה התוקף?':'ما تاريخ الصلاحية؟','מה התוקף על האריזה?':'ما تاريخ الصلاحية على العلبة؟','אריזה אחת':'علبة واحدة','חבילה אחת':'علبة واحدة',
+'קודם לוחצים "יאללה, סופרים"':'أولًا اضغط "يلا، نبدأ العدّ"','לא הצלחתי להתחיל':'لم أتمكن من البدء','בדוק חיבור ונסה שוב':'افحص الاتصال وحاول مرة أخرى','רשום כמה הגיע':'سجّل كم وصل','אין כמות':'لا توجد كمية','אם המדף ריק, חזור אחורה ולחץ "המדף ריק"':'إذا كان الرف فارغًا، ارجع واضغط "الرف فارغ"','רשומה כמות':'توجد كمية مسجّلة','אפס אותה קודם':'صفّرها أولًا','עוד רגע, שומר נתונים':'لحظة، جارٍ حفظ البيانات','רשום מספר':'اكتب عددًا','נספור שוב את זו':'لنعدّ هذا مرة أخرى','בול':'ممتاز','אתה מדויק':'أنت دقيق','נוסף ונשמר':'أُضيف وحُفظ','עודכן':'تم التحديث','נשלח לשם מייל בדיקה':'أُرسل إليه بريد تجريبي','מחשב המלצה ושולח…':'جارٍ حساب التوصية وإرسالها…','הקוד לא נכון':'الرمز غير صحيح','קוד מנהל לא נכון':'رمز المدير غير صحيح','הקוד הוחלף':'تم تغيير الرمز','מה שספרת שמור, הקלד את הקוד החדש':'ما عددته محفوظ، اكتب الرمز الجديد','צא והיכנס עם הקוד החדש':'اخرج وادخل بالرمز الجديد',
+'אין חיבור':'لا يوجد اتصال','בדוק אינטרנט':'افحص الإنترنت','מה שלא נשלח שמור בטלפון':'ما لم يُرسل محفوظ في الهاتف','לנסות שוב':'حاول مرة أخرى','הטלפון הזה לא יודע להקריא':'هذا الهاتف لا يستطيع القراءة بصوت',
+'יותר מדי ניסיונות':'محاولات كثيرة جدًا','נסו שוב בעוד 10 דקות':'حاول بعد 10 دقائق','הספירה הזאת כבר נסגרה':'هذا الجرد أُغلق بالفعل','כמות לא תקינה':'كمية غير صالحة','תוקף לא תקין':'تاريخ غير صالح','כתובת המייל לא תקינה':'عنوان البريد غير صالح','הרשימה מלאה':'القائمة ممتلئة','המנהל יכול למחוק מיילים':'يمكن للمدير حذف عناوين','סחורה חדשה לא נשמרה: מישהו פתח ספירה':'لم تُحفظ البضاعة الجديدة: بدأ شخص جردًا','ספרו אותה כחלק מהספירה':'عدّوها ضمن الجرد','אין עדיין המלצה לשלוח':'لا توجد توصية لإرسالها بعد','חייב להישאר לפחות מייל אחד שמקבל תמיד':'يجب أن يبقى بريد واحد على الأقل يستلم دائمًا',
+'רבע דרך':'ربع الطريق','מתחממים':'بدأنا نتحمّس','שלוק מים וממשיכים':'رشفة ماء ونتابع','חצי דרך':'نصف الطريق','מכאן זה רק בירידה':'من هنا أسهل','חוץ מהמדף העליון':'ما عدا الرف العلوي','שלושה רבעים!':'ثلاثة أرباع!','עוד 8 וזהו':'بقي 8 فقط','המבחנות כבר מוחאות כפיים':'الأنابيب تصفّق لك','סיימת':'أنهيت','כל 32 המבחנות':'كل الأنابيب الـ32','בזכותך לא ייגמר לאף מחלקה':'بفضلك لن ينقص شيء في أي قسم',
+'יפה! עוד אחת מאחוריך':'جميل! أنهيت واحدًا آخر','חד וחלק':'ممتاز','ככה עושים את זה':'هكذا يكون العمل','בול. ממשיכים':'ممتاز. نتابع','מדויק כמו מעבדה':'دقيق مثل المختبر','איזה קצב':'يا لها من سرعة','המדף מודה לך':'الرف يشكرك','נרשם. אתה על הגל':'سُجّل. أنت رائع','עבודה נקייה':'عمل نظيف','תותח. הבאה בתור':'بطل. التالي',
+/* הקראה בלבד */
+'הקלד את קוד הכניסה שקיבלת מהמנהל':'اكتب رمز الدخول الذي استلمته من المدير','לחץ על השם שלך':'اضغط على اسمك','אפשר לעצור בכל רגע, ולהמשיך אחר כך מאותה נקודה':'يمكنك التوقف في أي لحظة، والمتابعة لاحقًا من النقطة نفسها','אם הגיעה סחורה חדשה, לחץ על הגיעה סחורה':'إذا وصلت بضاعة جديدة، اضغط على: وصلت بضاعة','הוצא את כל האריזות מהמדף, גם את אלה שמאחור':'أخرج كل العلب من الرف، حتى التي في الخلف','אם אין כלום, לחץ על: המדף ריק':'إذا لم يوجد شيء، اضغط على: الرف فارغ','לחץ על הכפתור השחור, וצלם את התוויות':'اضغط على الزر الأسود، وصوّر الملصقات','אי אפשר לצלם?':'لا يمكن التصوير؟','לחץ על: בלי צילום, לרשום ביד':'اضغط على: بدون تصوير، أسجّل يدويًا','רשום עכשיו:':'المسجّل الآن:','ספור רק חבילות סגורות':'عدّ العلب المغلقة فقط','עם פלוס ומינוס מתקנים':'صحّح بزر الزائد والناقص','יש תאריך אחר?':'هل يوجد تاريخ آخر؟','לחץ על תאריך אחר':'اضغط على: تاريخ آخر','זה פג':'هذه منتهية','להוציא מהמדף':'أخرجها من الرف','סמן כמה נשאר בה: רבע, חצי, או שלושה רבעים':'حدّد كم بقي فيها: ربع، نصف، أو ثلاثة أرباع','אין חבילה פתוחה?':'لا توجد علبة مفتوحة؟','לא מסמנים כלום':'لا تحدّد شيئًا','לחץ על המספר של המבחנה שהגיעה':'اضغط على رقم الأنبوب الذي وصل','לחץ על השנה שכתובה על האריזה, ואחר כך על החודש':'اضغط على السنة المكتوبة على العلبة، ثم على الشهر',
+'לחץ על הוסף ליומן, כדי לא לשכוח':'اضغط على: أضف إلى التقويم، حتى لا تنسى','לא בטוח?':'لست متأكدًا؟','בדקת, והמספר נכון?':'فحصت والعدد صحيح؟','לחץ על הכפתור הלבן':'اضغط على الزر الأبيض',
+/* נתונים */
+'כללית':'كلاليت','מאוחדת':'مئوحيدت','מכבי':'مكابي','לאומית':'لئوميت','מאוחדת / מכבי':'مئوحيدت / مكابي','מכבי / מאוחדת':'مكابي / مئوحيدت','ירוק':'أخضر','סגול':'بنفسجي','אדום':'أحمر','חרדל':'خردلي','תכלת':'أزرق فاتح','צהוב':'أصفر','אדום / שתן':'أحمر / بول','אפור':'رمادي','לבן':'أبيض',"בז'":'بيج','צהוב שתן':'أصفر بول','כחול':'أزرق','כתום':'برتقالي','ורוד':'وردي','שקוף':'شفاف','חום':'بني','אדום ללא תוסף':'أحمر بدون مادة مضافة','שראל':'ساريل','אסף הרופא':'أساف هروفيه'
+};
+['كانون الثاني','شباط','آذار','نيسان','أيار','حزيران','تموز','آب','أيلول','تشرين الأول','تشرين الثاني','كانون الأول'].forEach((m,i)=>AR[MON[i]]=m);
+const each=s=>s.split(', ').map(T).join('، ');
+const ARP=[
+[/^שלום (.+)$/,m=>'مرحبًا '+m[1]],[/^(\d+) מתוך (\d+)$/,m=>`${m[1]} من ${m[2]}`],[/^עוד (\d+) ומסיימים$/,m=>`بقي ${m[1]} وننتهي`],[/^עברו (\d+) ימים$/,m=>`مرّ ${m[1]} يومًا`],[/^הספירה האחרונה הייתה לפני (\d+) ימים$/,m=>`آخر جرد كان قبل ${m[1]} يومًا`],[/^הבאה בעוד (\d+)$/,m=>`القادم بعد ${m[1]} يومًا`],
+[/^ממשיכים למבחנה (\d+)$/,m=>'نتابع إلى الأنبوب '+m[1]],[/^(\d+) ממתינים לשמירה$/,m=>`${m[1]} بانتظار الحفظ`],[/^אין קשר$/,()=>'لا يوجد اتصال'],
+[/^(כללית|מאוחדת \/ מכבי|מכבי \/ מאוחדת|מאוחדת|מכבי|לאומית), (.+)$/,m=>T(m[1])+'، '+T(m[2])],[/^(\d+), אריזה של (\d+)$/,m=>`${m[1]}، علبة من ${m[2]}`],[/^(\S+) (20\d\d)$/,m=>AR[m[1]]?AR[m[1]]+' '+m[2]:null],
+[/^· (?:בפעם הקודמת): (\d+)$/,m=>'· في المرة السابقة: '+m[1]],[/^· אמור להיות, כולל סחורה שהגיעה: (\d+)$/,m=>'· المتوقع، مع البضاعة التي وصلت: '+m[1]],
+[/^מצאתי:? (.+)$/,m=>'وجدت: '+T(m[1])],[/^זיהיתי (.+)$/,m=>'وجدت: '+T(m[1])],[/^(\d+) (?:אריזות|חבילות)$/,m=>m[1]+' علب'],[/^(אריזה אחת|\d+ אריזות), (.+)$/,m=>T(m[1])+'، '+T(m[2])],[/^ודא שכתוב (.+)$/,m=>'تأكد أنه مكتوب '+T(m[1])],
+[/^בצילום זו מבחנה (\d+)(?: או (\d+))?, ואתה במבחנה (\d+)$/,m=>`في الصورة الأنبوب ${m[1]}${m[2]?' أو '+m[2]:''}، وأنت في الأنبوب ${m[3]}`],[/^שים לב, רואים גם מבחנה (\d+)$/,m=>'انتبه، يظهر أيضًا الأنبوب '+m[1]],
+[/^אריזה מלאה היא (\d+)$/,m=>`العلبة الكاملة ${m[1]} حبة`],[/^כל הכבוד, (.+)$/,m=>'أحسنت، '+m[1]],[/^נספרו (\d+) יחידות, (\d+) מבחנות צולמו$/,m=>`تم عدّ ${m[1]} حبة، وتصوير ${m[2]} من الأنابيب`],[/^ההמלצה נשלחה אל (.+)$/,m=>'أُرسلت التوصية إلى '+m[1]],[/^(שראל|אסף הרופא): (\d+) מבחנות$/,m=>`${T(m[1])}: ${m[2]} أنابيب`],
+[/^סדר את מבחנה (\d+) מישן לחדש$/,m=>`رتّب الأنبوب ${m[1]} من الأقدم إلى الأحدث`],[/^להוציא מהמדף, פג: (.+)$/,m=>'أخرج من الرف، منتهية: '+each(m[1])],
+[/^בצילום ראיתי (\d+) אריזות, ורשום פחות$/,m=>`رأيت في الصورة ${m[1]} علب، والمسجّل أقل`],[/^בפעם הקודמת היו (\d+), ועכשיו (\d+)$/,m=>`في المرة السابقة كان ${m[1]}، والآن ${m[2]}`],[/^קודם רשמת (\d+)$/,m=>'سجّلت سابقًا '+m[1]],[/^שמירה נדחתה: (.+)$/,m=>'رُفض الحفظ: '+T(m[1])],[/^עוד לא נספרו: (.+)$/,m=>'لم تُعدّ بعد: '+m[1]],[/^נשלח אל (.+)$/,m=>'أُرسل إلى '+m[1]],
+[/^(למחוק את|יקבל תמיד:|יקבל רק כשבוחרים:) (.+)$/,m=>({'למחוק את':'حذف','יקבל תמיד:':'يستلم دائمًا:','יקבל רק כשבוחרים:':'يستلم فقط عند الاختيار:'})[m[1]]+' '+m[2]],
+[/^מבחנה (\d+), (כללית|מאוחדת \/ מכבי|מכבי \/ מאוחדת|מאוחדת|מכבי|לאומית) (.+?)(, נספרה)?$/,m=>`أنبوب ${m[1]}، ${T(m[2])} ${T(m[3])}${m[4]?'، تم عدّه':''}`],[/^חבילות סגורות של (\d+), (.+)$/,m=>`علب مغلقة من ${m[1]}، ${T(m[2])}`],[/^(רבע|חצי|שלושה רבעים), (\d+) יחידות$/,m=>`${T(m[1])}، ${m[2]} حبة`],[/^צעד (\d) מתוך (\d)$/,m=>`خطوة ${m[1]} من ${m[2]}`],
+[/^מבחנה מספר (\d+)$/,m=>'الأنبوب رقم '+m[1]],[/^תוקף (.+?), (.+)$/,m=>`صلاحية ${T(m[1])}، ${T(m[2])}`],[/^סך הכול (\d+) יחידות$/,m=>`المجموع ${m[1]} حبة`],
+[/^(אחר כך |כשסיימת, |כשזה נכון, )?לחץ על הכפתור האדום: (.+)$/,m=>({'אחר כך ':'بعد ذلك ','כשסיימת, ':'عندما تنتهي، ','כשזה נכון, ':'عندما يكون هذا صحيحًا، '}[m[1]]||'')+'اضغط على الزر الأحمر: '+T(m[2])],
+[/^ספור שוב את כל היחידות של מבחנה (\d+), הקלד את המספר, ולחץ על הכפתור האדום: (.+)$/,m=>`عدّ مرة أخرى كل حبات الأنبوب ${m[1]}، اكتب العدد، واضغط على الزر الأحمر: ${T(m[2])}`]
+];
+const HEB=/[א-ת]/;
+/* תרגום של משפט: ביטוי מוכר, אחר כך משפט-משפט, ואז תבניות עם מספרים. מה שלא מוכר נשאר בעברית */
+function T(s){
+  if(lang!=='ar'||!HEB.test(s))return s;
+  const pre=s.match(/^\s*/)[0],post=s.match(/\s*$/)[0],x=s.trim();
+  const one=y=>{if(AR[y])return AR[y];const b=y.replace(/[.!?]$/,''),e=y.slice(b.length).replace('?','؟');if(AR[b])return AR[b]+e;for(const [r,f] of ARP){const m=b.match(r),v=m&&f(m);if(v)return v+e}return y};
+  return pre+(AR[x]||x.split(/(?<=[.!?])\s+/).map(one).join(' '))+post}
+function trDom(root){
+  if(lang!=='ar'||view==='board'||view==='btube')return;
+  root.querySelectorAll('.joke').forEach(j=>{if(HEB.test(T(j.textContent)))j.remove()});
+  const w=document.createTreeWalker(root,4),l=[];while(w.nextNode())l.push(w.currentNode);
+  l.forEach(n=>{if(!n.parentElement.closest('[data-me],[data-lang]'))n.data=T(n.data)});
+  root.querySelectorAll('[aria-label],[placeholder]').forEach(n=>['aria-label','placeholder'].forEach(a=>{const v=n.getAttribute(a);if(v)n.setAttribute(a,T(v))}))}
+const locale=()=>lang==='ar'?'ar-JO-u-nu-latn':'he-IL',setLang=()=>{document.documentElement.lang=lang};
+const langs=()=>`<div class="chips lang" style="margin:0 0 14px">${[['he','עברית'],['ar','العربية']].map(([k,t])=>`<button data-lang="${k}" class="${lang===k?'on':''}" aria-pressed="${lang===k}" style="flex:1;font-size:20px">${t}</button>`).join('')}</div>`;
+/* ---------- ציור לכל צעד ---------- */
+let stage='out',reading=false;
+const bx=(x,y,w=44,h=36)=>`<rect class="f" x="${x}" y="${y}" width="${w}" height="${h}" rx="4"/><path stroke="#1d1430" d="M${x+w/2} ${y}v${h/3}"/>`,art=h=>`<svg class="art" viewBox="0 0 240 130" aria-hidden="true">${h}</svg>`;
+const ART={
+  out:art('<path d="M108 14v104M228 14v104M108 62h120M108 114h120"/>'+bx(118,24)+bx(170,24)+bx(170,76)+bx(14,76)+'<path class="a" d="M146 94H72M88 80L72 94l16 14"/>'),
+  cam:art(bx(16,52,76,62)+'<path d="M28 92h34M28 100h22" stroke="#1d1430"/><rect x="136" y="12" width="66" height="108" rx="10"/><rect class="f" x="148" y="38" width="42" height="42" rx="4"/><circle cx="169" cy="104" r="6"/><path class="a" d="M128 60H102M112 50l-10 10 10 10"/>'),
+  full:art(bx(38,78)+bx(90,78)+bx(142,78)+bx(64,38)+bx(116,38)+'<path class="a" d="M200 40v44M178 62h44"/>'),
+  open:art('<path class="f" d="M70 50h100v66H70z"/><path d="M70 50L44 30M170 50l26-20M70 50l26-26M170 50l-26-26"/><path stroke="#1d1430" d="M92 116V84M110 116V84M128 116V84M146 116V84"/>'),
+  sort:art([['1',172],['2',98],['3',24]].map(([n,x])=>`<rect class="f" x="${x}" y="30" width="52" height="52" rx="5"/><text x="${x+26}" y="63">${n}</text>`).join('')+'<path d="M12 86h216"/><path class="a" d="M60 110h124M168 98l16 12-16 12"/>')};
+const level=p=>`<svg class="lvl" viewBox="0 0 38 40" aria-hidden="true"><rect class="f" x="4" y="${36-32*p}" width="30" height="${32*p}"/><rect x="4" y="4" width="30" height="32" rx="3"/></svg>`;
+/* ---------- קול וצלילים ---------- */
+let view='',snd=store.get('snd',1),auto=store.get('auto',0),said=[],ac=null;
+const SPK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg>';
+const hear=more=>`<div class="hear"><button data-do="say">${SPK}<span>השמע</span></button>${more?'<button data-do="voice" aria-label="שפה וקול">שפה · لغة</button>':''}</div>`;
+/* צליל קצר: לחיצה, הצלחה, עצירה */
+function beep(kind){if(!snd)return;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();
+  ({tap:[[660,0,.05]],good:[[660,0,.09],[990,.1,.16]],bad:[[220,0,.16],[180,.19,.24]]})[kind].forEach(([f,at,len])=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+at;o.frequency.value=f;o.type='triangle';g.gain.setValueAtTime(.25,t);g.gain.exponentialRampToValueAtTime(.001,t+len);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+len)})}catch(e){}}
+const label=t=>document.querySelectorAll('[data-do=say] span').forEach(x=>x.textContent=T(t));
+function hush(){said=[];if(window.speechSynthesis)speechSynthesis.cancel();label('השמע')}
+/* משפט אחרי משפט, כי טלפונים קוטעים הקראה ארוכה */
+function speak(t,add){
+  if(!window.speechSynthesis)return add?0:toast('הטלפון הזה לא יודע להקריא',1);
+  const all=speechSynthesis.getVoices(),find=a=>all.find(x=>(a?/^ar/i:/^(he|iw)/i).test(x.lang));
+  if(all.length&&!find(lang==='ar'))return add?0:toast(lang==='ar'?'لا يوجد صوت عربي في هذا الهاتف. يمكن إضافته من إعدادات الهاتف، تحويل النص إلى كلام':'אין בטלפון הזה קול בעברית. מוסיפים אותו בהגדרות הטלפון, בהמרת טקסט לדיבור',1);
+  if(!add)hush();
+  const l=t.replace(/[→✓⚠▲]/g,' ').replace(/([.!?؟])\.+(?=\s|$)/g,'$1').replace(/−/g,'מינוס').replace(/¾/g,'שלושה רבעים').split(/(?<=[.!?؟])\s+|\n+/).map(s=>T(s.trim())).filter(s=>/[\p{L}\d]/u.test(s)).map(s=>{const a=/[\u0600-\u06ff]/.test(s),v=find(a),u=new SpeechSynthesisUtterance(s);u.lang=a?'ar-SA':'he-IL';if(v)u.voice=v;u.rate=.9;return u});
+  if(!l.length)return;
+  said.push(...l);l[l.length-1].onend=e=>{if(said[said.length-1]===e.target){said=[];label('השמע')}};l.forEach(u=>{u.onerror=l[l.length-1].onend;speechSynthesis.speak(u)});label('עצור')}
+/* מקריא את מה שכתוב, בלי בדיחות, סטנד וכפתורי משנה */
+function written(root){const q='h1,h2,p,li,.line div,.ord,.tiles div,.brow,.mail,.lot header,tr';
+  return [...root.querySelectorAll(q)].filter(x=>!x.closest('.joke,.hear,.rack,.months')&&!x.parentElement.closest(q)).map(x=>x.innerText.replace(/\s*\n\s*/g,', ').replace(/^(\d, ){3}/,'')).filter(Boolean).join('.\n')}
+const red=()=>{const g=[...app.querySelectorAll('.go')].pop();return g?`לחץ על הכפתור האדום: ${g.innerText}.`:''};
+const talk={
+  pin:()=>'הקלד את קוד הכניסה שקיבלת מהמנהל. אחר כך '+red(),
+  who:()=>'מי במשמרת? לחץ על השם שלך.',
+  home:()=>written($('.head'))+'.\n'+red()+(D.round?' אפשר לעצור בכל רגע, ולהמשיך אחר כך מאותה נקודה.':' אם הגיעה סחורה חדשה, לחץ על הגיעה סחורה.'),
+  count(){const t=tube(cur),full=lots.filter(l=>l.packs),who=`מבחנה מספר ${cur}. ${t.fund}, ${t.color}.\n`,only=$('#app .pad .hott[style]')?'סופרים רק את המדף הזה.\n':'',n=note?$('.said').innerText+'\n':'';
+    return {
+      out:()=>who+only+'הוצא את כל האריזות מהמדף, גם את אלה שמאחור.\nכשסיימת, לחץ על הכפתור האדום: הוצאתי.\nאם אין כלום, לחץ על: המדף ריק.',
+      cam:()=>(mode==='rec'?who:'')+n+'לחץ על הכפתור השחור, וצלם את התוויות. ישר ומקרוב.\nאי אפשר לצלם? לחץ על: בלי צילום, לרשום ביד.',
+      full:()=>only+n+(full.length?'רשום עכשיו:\n'+full.map(l=>`תוקף ${nice(l.exp)}, ${l.packs===1?'חבילה אחת':l.packs+' חבילות'}${left(l.exp)<0?'. זה פג. להוציא מהמדף':''}.`).join('\n')+'\n':'')+'ספור רק חבילות סגורות. עם פלוס ומינוס מתקנים.\nיש תאריך אחר? לחץ על תאריך אחר.\nכשזה נכון, לחץ על הכפתור האדום: הלאה.',
+      open:()=>`יש חבילה פתוחה? סמן כמה נשאר בה: רבע, חצי, או שלושה רבעים.\nאין חבילה פתוחה? לא מסמנים כלום.\nסך הכול ${sum(lots,t.pack)} יחידות.\n${red()}`
+    }[stage]()},
+  end:()=>written($('.head'))+'.\n'+written($('.pad .lot'))+'.\nלחץ על הוסף ליומן, כדי לא לשכוח.\n'+red(),
+  rec:()=>'הגיעה סחורה. לחץ על המספר של המבחנה שהגיעה.',
+  check:()=>`${written(app)}.\nספור שוב את כל היחידות של מבחנה ${back[0]}, הקלד את המספר, ו${red()}`
+};
+const words=()=>{const s=over.firstElementChild;if(!s)return talk[view]?talk[view]():written(app);
+  if(s.querySelector('.months'))return s.querySelector('h2').innerText+'.\nלחץ על השנה שכתובה על האריזה, ואחר כך על החודש.';
+  if(s.querySelector('[data-do=sure]'))return written(s)+'.\nלא בטוח? לחץ על הכפתור האדום: אבדוק שוב.\nבדקת, והמספר נכון? לחץ על הכפתור הלבן.';
+  const g=s.querySelector('.go');return written(s)+(g?`.\nכשסיימת, לחץ על הכפתור האדום: ${g.innerText}.`:'')};
+const tell=()=>{if(auto)speak(words())};
+document.addEventListener('click',e=>{const b=e.target.closest('button,.shot');if(!b||e.target.id==='cam')return;beep('tap');if(b.dataset.do!=='say')hush()},true);
+if(window.speechSynthesis)speechSynthesis.getVoices();
+function show(v,same){view=v;over.innerHTML='';app.innerHTML=views[v]();$('.head').insertAdjacentHTML('afterbegin',hear(1));trDom(app);net();if(same)return;scrollTo(0,0);tell()}
 const views={
-  pin:()=>`<div class="head"><h1>שעת מבחן</h1><p style="margin-top:8px">ספירת המבחנות של המחסן</p></div><div class="pad"><h2>קוד כניסה</h2><p class="mute">מקלידים פעם אחת בטלפון הזה.</p><input id="code" inputmode="numeric" autocomplete="off" aria-label="קוד כניסה"><p></p><button class="go" data-do="login">כניסה</button></div>`,
-  who:()=>`<div class="head"><h1>מי במשמרת?</h1><p style="margin-top:8px">השם נרשם ליד כל מבחנה שספרת.</p></div><div class="pad chips">${D.workers.map(w=>`<button data-me="${esc(w)}" style="font-size:22px;flex:1 1 40%;min-height:72px"><b>${esc(w)}</b></button>`).join('')}</div>`,
+  pin:()=>`<div class="head"><h1>שעת מבחן</h1><p style="margin-top:8px">ספירת המבחנות של המחסן</p></div><div class="pad">${langs()}<h2>קוד כניסה</h2><p class="mute">מקלידים פעם אחת בטלפון הזה.</p><input id="code" inputmode="numeric" autocomplete="off" aria-label="קוד כניסה"><p></p><button class="go" data-do="login">כניסה</button></div>`,
+  who:()=>`<div class="head"><h1>מי במשמרת?</h1><p style="margin-top:8px">השם נרשם ליד כל מבחנה שספרת.</p></div><div class="pad">${langs()}<div class="chips">${D.workers.map(w=>`<button data-me="${esc(w)}" style="font-size:22px;flex:1 1 40%;min-height:72px"><b>${esc(w)}</b></button>`).join('')}</div></div>`,
   home(){const n=doneN(),all=D.tubes.length,d=D.lastCount?Math.floor((Date.now()-D.lastCount)/864e5):null,left=all-n;
     const say=D.round?(n===all?'הכול נספר. נשאר רק לסיים.':n?`${n} מתוך ${all}. עוד ${left} ומסיימים.`:'הכול מוכן. מתחילים ממבחנה 1.'):d===null?'הספירה הראשונה באפליקציה.':d>=D.every?`עברו ${d} ימים. הגיע הזמן לספור.`:`הספירה האחרונה הייתה לפני ${d} ימים. הבאה בעוד ${D.every-d}.`;
     return `<div class="head"><div class="row"><span>שלום ${esc(me)}</span><span class="net" id="net"></span><button data-go="who">החלף</button></div><h1>שעת מבחן</h1><p style="margin:8px 0 0;font-size:19px">${say}</p>${rack()}</div>
-    <div class="pad"><button class="go" data-do="${n===all?'check':'start'}">${n===all?'לסיים ולשלוח':D.round?'ממשיכים למבחנה '+next(0):'יאללה, סופרים'}</button><p></p>${D.round?'':'<button class="wide" data-go="rec" style="min-height:58px;font-size:19px"><b>הגיעה סחורה</b></button><p></p>'}<button class="wide" data-do="how">איך עושים את זה?</button><p></p><button class="wide" data-go="mails">מיילים</button>
+    <div class="pad"><button class="go" data-do="${n===all?'check':'start'}">${n===all?'לסיים ולשלוח':D.round?'ממשיכים למבחנה '+next(0):'יאללה, סופרים'}</button><p></p>${D.round?'':'<button class="wide" data-go="rec" style="min-height:58px;font-size:19px"><b>הגיעה סחורה</b></button><p></p>'}<button class="wide" data-do="how">איך עושים את זה?</button><p></p><button class="wide" data-go="mails">מיילים</button><p></p><button class="wide" data-do="boss">מסך מנהל</button>
     <p class="joke">${esc(D.jokes[joke%D.jokes.length]||'')}</p>${D.round?'<p class="mute" style="text-align:center">אפשר לעצור בכל רגע. מישהו אחר יכול להמשיך מאותה נקודה.</p>':''}</div>`},
-  count(){const t=tube(cur),p=D.prev[cur],tot=sum(lots,t.pack);
-    return `<div class="head" style="--g:${col(cur)};--t:${txt(cur)};padding-bottom:52px"><div class="row"><button data-go="home">→ לסטנד</button><span>${mode==='rec'?'סחורה חדשה':doneN()+' מתוך '+D.tubes.length}</span><span class="net" id="net"></span></div>
-      <div class="tube"><div><div class="no big">${cur}</div><div class="nm big">${esc(t.fund)}, ${esc(t.color)}</div><div>${esc(t.sku)}, אריזה של ${t.pack}</div></div>${pic(cur)}</div></div>
-    <div class="pad" style="padding-bottom:10px"><label class="shot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.6"/></svg><span id="st">${shot?'צילום נוסף':'צלם את האריזות'}</span><input type="file" id="cam" accept="image/*" capture="environment" aria-label="צלם את האריזות"></label>
-    ${mode==='count'&&D.tubes.some(x=>x.n!==cur&&x.sku===t.sku)?'<p class="hott" style="font-size:20px;margin:12px 4px 0">סופרים רק את המדף הזה</p>':''}
-    ${note?`<p class="said${note.startsWith('עצור')?' stop':''}" role="status">${note}</p>`:''}
-    <p style="margin:12px 4px 0"><b>${mode==='rec'?'הגיעו':'עכשיו'}: <span id="tot">${tot}</span></b>${mode==='count'&&p&&p.total!=null?`<span class="mute"> · ${p.got?'אמור להיות, כולל סחורה שהגיעה':'בפעם הקודמת'}: ${p.total}</span>`:''}</p>
-    ${lots.map((l,i)=>{const m=left(l.exp),q=[1,2,3].map(k=>Math.round(t.pack*k/4));return `<section class="lot"><header><b>${nice(l.exp)}</b><span class="${m<3?'hott':''}">${m<0?'פג! להוציא מהמדף':m<1?'פג החודש':m<3?'קצר. שים קדימה':'תוקף טוב'}</span></header>
-      <div class="two"><label for="p${i}">חבילות של ${t.pack}</label><div class="step"><button data-inc="${i}" aria-label="עוד חבילה">+</button><input id="p${i}" data-f="packs" data-i="${i}" inputmode="numeric" value="${l.packs||''}" placeholder="0"><button data-dec="${i}" aria-label="פחות חבילה">−</button></div></div>
-      <div class="two" style="align-items:start"><label for="l${i}" style="padding-top:10px">חבילה פתוחה</label><div class="open">${['רבע','חצי','¾'].map((s,k)=>`<button data-q="${i}" data-v="${q[k]}" class="${l.loose===q[k]?'on':''}">${s}<br><small>${q[k]}</small></button>`).join('')}<button data-plus="${i}" data-v="10">+10</button><button data-plus="${i}" data-v="20">+20</button><input id="l${i}" data-f="loose" data-i="${i}" inputmode="numeric" value="${l.loose||''}" placeholder="מספר" aria-label="בודדות, מספר מדויק"></div></div></section>`}).join('')}
-    <p></p><button data-do="addlot" class="wide">${lots.length?'+ חבילה עם תאריך אחר':'+ לרשום ידנית: בחר תאריך'}</button><p class="mute" style="margin:8px 4px 0">כמה תאריכים? לכל תאריך כרטיס משלו.</p><p class="joke">${esc(D.jokes[(cur+joke)%D.jokes.length]||'')}</p></div><div style="height:96px"></div>
-    <div class="foot"><div>${mode==='rec'?'<button data-go="rec">ביטול</button>':'<button data-do="none">אין במלאי</button>'}<button class="go" data-do="save">${mode==='rec'?'שמור':'שמור, הבאה!'}</button></div></div>`},
+  count(){const t=tube(cur),p=D.prev[cur],tot=sum(lots,t.pack),rec=mode==='rec',path=rec?['cam','full','open','sort']:['out','cam','full','open','sort'],at=path.indexOf(stage);
+    const same=!rec&&D.tubes.some(x=>x.n!==cur&&x.sku===t.sku)?'<p class="hott" style="font-size:20px;margin:0 0 10px">סופרים רק את המדף הזה</p>':'';
+    const said=note?`<p class="said${note.startsWith('עצור')?' stop':''}" role="status" style="margin:0 0 12px">${note}</p>`:'';
+    const when=l=>{const m=left(l.exp);return`<header><b>${nice(l.exp)}</b><span class="${m<3?'hott':''}">${m<0?'פג! להוציא מהמדף':m<1?'פג החודש':m<3?'קצר. שים קדימה':'תוקף טוב'}</span></header>`};
+    const cam=(big,text)=>`<label class="shot ${big?'huge':''}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.6"/></svg><span id="st">${text}</span><input type="file" id="cam" accept="image/*" capture="environment" aria-label="צלם את האריזות"></label>`;
+    const total=`<p style="margin:12px 4px 0"><b>${rec?'הגיעו':'עכשיו'}: <span id="tot">${tot}</span></b>${!rec&&p&&p.total!=null?`<span class="mute"> · ${p.got?'אמור להיות, כולל סחורה שהגיעה':'בפעם הקודמת'}: ${p.total}</span>`:''}</p>`;
+    const foot=(back,go)=>`<div style="height:96px"></div><div class="foot"><div><button data-st="${back}">→ חזרה</button>${go}</div></div>`;
+    const body={
+      out:()=>`${ART.out}<h2>הוצא את כל האריזות מהמדף</h2><p>גם את אלה שמאחור.</p>${same}<button class="go" data-st="cam">הוצאתי</button><p></p><button class="wide" data-do="none" style="min-height:58px"><b>המדף ריק</b></button>`,
+      cam:()=>`${ART.cam}<h2>צלם את התוויות</h2><p>ישר ומקרוב.</p>${same}${said}${cam(1,'לצלם')}<p></p><button class="wide" data-st="full" style="min-height:58px"><b>בלי צילום, לרשום ביד</b></button>`,
+      full:()=>`${ART.full}<h2>כמה חבילות סגורות?</h2>${same}${said}${lots.map((l,i)=>`<section class="lot">${when(l)}<div class="step"><button data-inc="${i}" aria-label="עוד חבילה">+</button><input data-f="packs" data-i="${i}" inputmode="numeric" value="${l.packs||''}" placeholder="0" aria-label="חבילות סגורות של ${t.pack}, ${nice(l.exp)}"><button data-dec="${i}" aria-label="פחות חבילה">−</button></div></section>`).join('')}
+        <p></p><button data-do="addlot" class="wide" style="min-height:58px"><b>${lots.length?'+ תאריך אחר':'+ בחר תאריך'}</b></button><p></p>${cam(0,'לצלם עוד')}${total}${foot(rec||at>0?'cam':'out','<button class="go" data-do="toopen">הלאה</button>')}`,
+      open:()=>{const q=[1,2,3].map(k=>Math.round(t.pack*k/4));return`${ART.open}<h2>יש חבילה פתוחה?</h2><p>סמן כמה נשאר בה. אין? פשוט לשמור.</p>${lots.map((l,i)=>`<section class="lot">${when(l)}<div class="open">${q.map((v,k)=>`<button data-q="${i}" data-v="${v}" class="${l.loose===v?'on':''}" aria-label="${['רבע','חצי','שלושה רבעים'][k]}, ${v} יחידות">${level((k+1)/4)}<small>${v}</small></button>`).join('')}<button data-plus="${i}" data-v="10" dir="ltr">+10</button><button data-plus="${i}" data-v="20" dir="ltr">+20</button><input data-f="loose" data-i="${i}" inputmode="numeric" value="${l.loose||''}" placeholder="מספר" aria-label="בודדות, מספר מדויק"></div></section>`).join('')}${total}${foot('full',`<button class="go" data-do="save">${rec?'שמור':'שמור, הבאה!'}</button>`)}`}
+    };
+    return `<div class="head${stage==='full'||stage==='open'?' slim':''}" style="--g:${col(cur)};--t:${txt(cur)}"><div class="row"><button data-go="${rec?'rec':'home'}">→ ${rec?'חזרה':'לסטנד'}</button><span>${rec?'סחורה חדשה':doneN()+' מתוך '+D.tubes.length}</span><span class="net" id="net"></span></div>
+      <div class="tube"><div><div class="no big">${cur}</div><div class="nm big">${esc(t.fund)}, ${esc(t.color)}</div><div class="sku">${esc(t.sku)}, אריזה של ${t.pack}</div></div>${pic(cur)}</div></div>
+    <div class="pad"><div class="path" aria-label="צעד ${at+1} מתוך ${path.length}">${path.map((s,i)=>`<span class="${i<at?'was':i===at?'here':''}">${i<at?'✓':i+1}</span>`).join('')}</div>${body[stage]()}</div>`},
   rec(){return `<div class="head"><div class="row"><button data-go="home">→ חזרה</button><span></span><span class="net" id="net"></span></div><h1>הגיעה סחורה</h1><p style="margin:8px 0 0;font-size:19px">איזו מבחנה הגיעה?</p>${rack('r')}</div><div class="pad"><p class="joke">בוחרים מבחנה, מצלמים או רושמים, ומסדרים מישן לחדש.</p></div>`},
   mails(){return `<div class="head"><div class="row"><button data-go="home">→ לסטנד</button><span></span><span class="net" id="net"></span></div><h1>מיילים</h1><p style="margin:8px 0 0;font-size:19px">מי מקבל את ההמלצה בסוף הספירה.</p></div>
     <div class="pad">${D.mails.map((x,i)=>`<section class="lot"><div class="mail ${x.always?'yes':''}" style="margin:0"><i>${x.always?'✓':''}</i><span>${esc(x.m)}<small>${x.always?'מקבל תמיד':'רק כשבוחרים אותו'}</small></span></div><div class="chips" style="margin-top:10px"><button data-mact="${x.always?'choose':'always'}" data-i="${i}">${x.always?'רק כשבוחרים':'שיקבל תמיד'}</button><button data-mact="remove" data-i="${i}">מחק</button></div></section>`).join('')}
-    <h2 style="margin-top:22px">להוסיף מייל</h2><div class="addm"><input id="nm" type="email" inputmode="email" autocomplete="off" placeholder="name@example.com" aria-label="מייל חדש"><button data-do="addmail">הוסף</button></div><p class="mute">כל אחד יכול להוסיף מייל. לשנות מי מקבל תמיד, או למחוק, אפשר רק עם קוד מנהל.</p>
+    <h2 style="margin-top:22px">להוסיף מייל</h2><div class="addm"><input id="nm" type="email" inputmode="email" autocomplete="off" placeholder="name@example.com" aria-label="מייל חדש"><button data-do="addmail">הוסף</button></div><p class="mute">כל אחד יכול להוסיף מייל. לשנות מי מקבל תמיד, או למחוק, אפשר רק עם קוד מנהל.</p><p class="mute">כשמגיע הזמן לספור, כל מי שברשימה מקבל תזכורת במייל.</p>
     ${D.lastCount?'<button class="wide" data-do="resend">לשלוח שוב את ההמלצה האחרונה</button>':''}</div>`},
   check(){const c=back[0],t=tube(c);
     return `<div class="head"><div class="row"><button data-go="home">→ לסטנד</button><span></span><span class="net" id="net"></span></div><h1>בדיקת פתע</h1><p style="margin:8px 0 16px;font-size:19px">רגע לפני הסוף, ספור שוב רק את זו. בלי להציץ.</p><div class="tube"><div><div class="no big">${c}</div><div class="nm big">${esc(t.fund)}, ${esc(t.color)}</div></div>${pic(c)}</div></div>
     <div class="pad"><h2>כמה יחידות יש בסך הכול?</h2><p class="mute">אריזה מלאה היא ${t.pack}.</p><input id="again" inputmode="numeric" aria-label="סך הכול יחידות"><p></p><button class="go" data-do="again">בדוק אותי</button></div>`},
   end(){const g=s=>D.end.order.filter(o=>o.sup===s);
     return `<div class="head"><h1>כל הכבוד, ${esc(me)}</h1><p style="margin:8px 0 0;font-size:19px">נספרו ${D.end.total} יחידות, ${D.end.shots} מבחנות צולמו. ${D.end.sent.length?'ההמלצה נשלחה אל '+esc(D.end.sent.join(', '))+'.':'המייל לא יצא, אבל הכול שמור. אפשר לשלוח שוב ממסך המיילים.'}</p>${rack()}</div>
-    <div class="pad"><p class="mute">זו המלצה בלבד. שום דבר לא הוזמן.</p>${['שראל','אסף הרופא'].map(s=>`<h2 style="margin-top:18px">${s}: ${g(s).length} מבחנות</h2>${g(s).map(o=>`<div class="ord"><b>${o.n}</b><span>${esc(o.fund)}, ${esc(o.color)}${o.urgent?' <span class="hott">דחוף</span>':''}</span><b>${o.units}</b></div>`).join('')||'<p class="mute">אין מה להזמין.</p>'}`).join('')}<p></p><button class="go" data-do="bye">למסך הראשי</button></div>`}
+    <div class="pad"><section class="lot" style="margin:0 0 16px"><b style="font-size:19px">שים תזכורת לספירה הבאה</b><p style="margin:6px 0 12px;font-size:19px">${longDay(nextDay())}</p><button class="wide" data-do="cal"><b>הוסף ליומן</b></button><p class="mute" style="margin:10px 0 0">היומן יזכיר יום לפני, וגם ביום עצמו. ביומן צריך ללחוץ על שמירה.</p></section><p class="mute">זו המלצה בלבד. שום דבר לא הוזמן.</p>${['שראל','אסף הרופא'].map(s=>`<h2 style="margin-top:18px">${s}: ${g(s).length} מבחנות</h2>${g(s).map(o=>`<div class="ord"><b>${o.n}</b><span>${esc(o.fund)}, ${esc(o.color)}${o.urgent?' <span class="hott">דחוף</span>':''}</span><b>${o.units}</b></div>`).join('')||'<p class="mute">אין מה להזמין.</p>'}`).join('')}<p></p><button class="go" data-do="bye">למסך הראשי</button></div>`}
 };
+/* ---------- מסך מנהל. הקוד נשמר בזיכרון בלבד, לא בטלפון ---------- */
+let B=null,mp='',bt='now',br=0,bn=0;
+const day=d=>new Date(d).toLocaleDateString('he-IL',{day:'numeric',month:'numeric',year:'2-digit'}),clock=d=>day(d)+' '+new Date(d).toLocaleTimeString('he-IL',{hour:'2-digit',minute:'2-digit'}),num=x=>Math.round(x).toLocaleString('he-IL');
+const nm=n=>{const t=tube(n);return t?esc(t.fund)+', '+esc(t.color):''};
+const barr=(v,max)=>`<div class="bar" aria-hidden="true"><i style="width:${max?Math.min(100,v/max*100):0}%"></i></div>`;
+const none=t=>`<p class="mute" style="margin-top:14px">${t}</p>`;
+const btabs={
+  now(){const k=B.stock.filter(s=>s.known),un=B.stock.length-k.length,s=f=>k.reduce((a,x)=>a+x[f],0);
+    if(!k.length)return none('עוד לא נספרה אף מבחנה. אחרי הספירה הראשונה המלאי יופיע כאן.');
+    return `<div class="tiles">${[['דחוף להזמין',k.filter(x=>x.urgent).length,'מבחנות'],['מתחת ליעד',k.filter(x=>x.valid<x.goal).length,'מבחנות'],['פג בקרוב',s('soon'),'יחידות, עד 3 חודשים'],['כבר פג',s('old'),'יחידות']].map(([a,b,c])=>`<div><span>${a}</span><b>${num(b)}</b><small>${c}</small></div>`).join('')}</div>
+    <p class="mute" style="margin-top:12px">לפי הספירה האחרונה של כל מבחנה ומה שהגיע אחריה. מה שנופק למחלקות מאז לא מופיע כאן.${un?` ${un} מבחנות עוד לא נספרו.`:''}</p>
+    <p class="mute">הפס: מלאי בתוקף ארוך מתוך היעד. מהכי חסר להכי מלא.</p>
+    ${k.sort((a,b)=>a.cover-b.cover).map(x=>`<button class="brow" data-bn="${x.n}"><b>${x.n}</b><span><span class="bl"><span>${esc(x.name)}</span><span>${num(x.valid)} מתוך ${num(x.goal)}</span></span>${barr(x.valid,x.goal)}<small>${x.urgent?'<span class="hott">⚠ דחוף</span> · ':''}מספיק לכ-${x.cover.toFixed(1)} חודשים${x.old?` · ${num(x.old)} פגו`:''}</small></span></button>`).join('')}`},
+  orders(){const rs=B.rounds.filter(r=>r.closed);if(!rs.length)return none('ההמלצה הראשונה תופיע כאן אחרי שמסיימים ספירה.');
+    const r=rs[br]||rs[0];
+    return `<div class="chips" style="margin-top:12px">${rs.slice(0,6).map((x,i)=>`<button data-br="${i}" class="${x===r?'on':''}">${day(x.closed)}</button>`).join('')}</div>
+    <p class="mute" style="margin-top:12px">האפליקציה לא מזמינה. כאן מסמנים מה הזמנת בפועל. "הגיע" נספר ממה שנרשם ב"הגיעה סחורה" עד הספירה הבאה.</p>
+    ${r.orders.length?[...new Set(r.orders.map(o=>tube(o.n).sup))].map(s=>{const l=r.orders.filter(o=>tube(o.n).sup===s).sort((a,b)=>b.urgent-a.urgent||a.n-b.n),w=l.filter(o=>!o.ordered);
+      return `<h2 style="margin-top:20px">${esc(s)}</h2>${w.length?`<button class="wide" style="margin-top:10px" data-oall="${esc(s)}"><b>הזמנתי הכול לפי ההמלצה (${w.length})</b></button>`:''}${l.map(o=>`<div class="brow"><b>${o.n}</b><span><span class="bl"><span>${nm(o.n)}</span>${o.urgent?'<span class="hott">⚠ דחוף</span>':''}</span><small>הומלץ ${num(o.units)} · ${o.ordered?`הוזמן ${num(o.ordered)} ב-${day(o.when)}`:'עוד לא הוזמן'} · הגיע ${num(o.came)}</small></span><button data-one="${o.n}">${o.ordered?'שינוי':'הזמנתי'}</button></div>`).join('')}`}).join(''):none('בספירה הזאת לא היה מה להזמין.')}`},
+  hist(){const ns=B.stock.filter(s=>B.use[s.n].length);
+    return `<h2 style="margin-top:18px">ספירות</h2>${B.rounds.map(r=>`<section class="lot"><header><b>${r.closed?day(r.closed):'פתוחה עכשיו'}</b><span>${r.closed?'סגר: '+esc(r.closer):r.done+' מתוך '+D.tubes.length}</span></header><p>${num(r.total)} יחידות · ${r.shots} צולמו · נפתחה ${clock(r.at)}</p><p>ספרו: ${r.who.map(w=>`${esc(w.w)} (${w.c})`).join(', ')||'עוד אף אחד'}</p>${r.flags.length?`<p><b>חריגים:</b> ${r.flags.map(f=>`מבחנה ${f.n}, ${esc(f.why)} (${esc(f.by)})`).join('; ')}</p>`:''}${r.closed?`<p class="mute" style="margin:0;overflow-wrap:anywhere">המייל: ${esc(r.sent)}</p>`:''}</section>`).join('')||none('עוד אין ספירות.')}
+    <h2 style="margin-top:22px">צריכה בחודש</h2>${ns.length?`<p class="mute" style="margin-top:8px">בין שתי הספירות האחרונות. הערכה מינימלית: לא כוללת מה שפג.</p><table class="tb"><tr><th>מבחנה</th><th>צפי</th><th>בפועל</th></tr>${ns.map(s=>{const u=B.use[s.n].slice(-1)[0].real;return`<tr><td>${s.n}. ${esc(s.name)}</td><td>${num(s.month)}</td><td>${u>s.month*1.2?`<b>${num(u)} ▲</b>`:num(u)}</td></tr>`}).join('')}</table><p class="mute">▲ גבוה מהצפי ביותר מ-20%.</p>`:none('הצריכה מחושבת מההפרש בין שתי ספירות, בהפרש של חודש לפחות. עוד אין מספיק נתונים.')}`},
+  act(){return `<h2 style="margin-top:18px">מי נכנס</h2><p class="mute" style="margin-top:8px">לפי השם שנבחר במסך. נרשם לכל היותר פעם בחצי שעה לכל שם.</p>${B.enter.length?`<table class="tb"><tr><th>מתי</th><th>שם</th><th>קוד</th></tr>${B.enter.map(e=>`<tr><td>${clock(e.at)}</td><td>${esc(e.w)}</td><td>${esc(e.role)}</td></tr>`).join('')}</table>`:none('עוד אין כניסות רשומות.')}
+    <h2 style="margin-top:22px">מה הגיע</h2>${B.got.length?`<table class="tb"><tr><th>מתי</th><th>מבחנה</th><th>תוקף</th><th>יחידות</th><th>רשם</th></tr>${B.got.map(g=>`<tr><td>${day(g.at)}</td><td>${g.n}</td><td>${g.exp.slice(5)}/${g.exp.slice(2,4)}</td><td>${num(g.units)}</td><td>${esc(g.by)}</td></tr>`).join('')}</table>`:none('עוד לא נרשמה סחורה שהגיעה.')}`},
+  codes(){return `<h2 style="margin-top:18px">החלפת קודים</h2><p class="mute" style="margin-top:8px">6 ספרות. אפשר תבנית שקל לזכור, כמו שלוש ספרות שחוזרות פעמיים. שדה ריק נשאר בלי שינוי.</p>
+    <p style="margin-top:14px"><label for="c1"><b>קוד כניסה חדש, לעובדים</b></label></p><input id="c1" inputmode="numeric" autocomplete="off" maxlength="6"><p style="margin-top:14px"><label for="c2"><b>קוד מנהל חדש, רק לך</b></label></p><input id="c2" inputmode="numeric" autocomplete="off" maxlength="6"><p></p><button class="go" data-do="codes">להחליף</button><p class="mute" style="margin-top:12px">אחרי החלפת קוד הכניסה, כל עובד יקליד פעם אחת את הקוד החדש. מה שכבר ספר לא יאבד.</p>`}
+};
+views.board=()=>`<div class="head"><div class="row"><button data-go="home">→ לסטנד</button><span></span><span class="net" id="net"></span><button data-do="bload">רענן</button></div><h1>מסך מנהל</h1></div><div class="pad"><div class="tabs" role="tablist">${[['now','מלאי'],['orders','הזמנות'],['hist','היסטוריה'],['act','פעילות'],['codes','קודים']].map(([k,t])=>`<button role="tab" aria-selected="${k===bt}" data-bt="${k}" class="${k===bt?'on':''}">${t}</button>`).join('')}</div>${btabs[bt]()}</div>`;
+views.btube=()=>{const s=B.stock.find(x=>x.n===bn),h=B.hist[bn],u=B.use[bn],mx=Math.max(...h.map(x=>x.total),s.goal||0);
+  const list=(a,f,m)=>`<table class="tb bars">${a.slice(-8).reverse().map(x=>`<tr><td>${day(x.at)}</td><td>${barr(x[f],m)}</td><td>${num(x[f])}</td></tr>`).join('')}</table>`;
+  return `<div class="head" style="--g:${col(bn)};--t:${txt(bn)}"><div class="row"><button data-do="bback">→ חזרה</button><span></span><span class="net" id="net"></span></div><div class="tube"><div><div class="no big">${bn}</div><div class="nm big">${nm(bn)}</div></div>${pic(bn)}</div></div><div class="pad">
+  <div class="tiles">${[['במלאי',s.total],['בתוקף ארוך',s.valid],['יעד',s.goal],['צפי בחודש',s.month]].map(([a,b])=>`<div><span>${a}</span><b>${num(b)}</b></div>`).join('')}</div>
+  <h2 style="margin-top:22px">כמה נספר בכל ספירה</h2>${h.length?list(h,'total',mx):none('עוד אין ספירה שהסתיימה.')}
+  <h2 style="margin-top:22px">צריכה בחודש</h2>${u.length?list(u,'real',Math.max(...u.map(x=>x.real),s.month)):none('יופיע אחרי שתי ספירות.')}</div>`};
+async function board(){try{B=await call('apiBoard',mp);bt='now';br=0;show('board');return true}catch(e){mp='';toast(err(e));return false}}
+const sid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+async function mark(rows){const r=B.rounds.filter(r=>r.closed)[br];try{B=await call('apiOrder',mp,{round:r.id,rows,by:me,sid:sid()});over.innerHTML='';show('board');toast('נרשם')}catch(e){toast(err(e))}}
+/* תזכורת לספירה הבאה: ביום חול, 8 בבוקר */
+function nextDay(){const d=new Date(D.lastCount+D.every*864e5);if(d.getDay()>4)d.setDate(d.getDate()-(d.getDay()-4));d.setHours(8,0,0,0);return d}
+const longDay=d=>d.toLocaleDateString(locale(),{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const go2=s=>{stage=s;show('count')};
 function openTube(n){if(!D.round)return toast('קודם לוחצים "יאללה, סופרים"');
   mode='count';cur=n;shot=0;note='';t0=Date.now();const k=D.round.id+'|'+n,was=D.done[n],p=D.prev[n];
   if(draft&&draft.k===k){lots=draft.lots;shot=draft.shot}
   else{lots=[...new Set([...(p?p.dates:[]),...(was?was.rows.map(r=>r.exp):[])])].sort().map(e=>{const r=was&&was.rows.find(r=>r.exp===e);return{exp:e,packs:r?r.packs:0,loose:r?r.loose:0}});shot=was&&was.shot||0}
-  show('count')}
-function openRec(n){mode='rec';cur=n;lots=[];shot=0;note='';show('count')}
+  go2(was||draft&&draft.k===k?'full':'out')}
+function openRec(n){mode='rec';cur=n;lots=[];shot=0;note='';go2('cam')}
 function keep(){if(mode==='rec')return;draft={k:D.round.id+'|'+cur,lots,shot};store.set('draft',draft)}
-const redraw=()=>{const y=scrollY;show('count');scrollTo(0,y)};
+const redraw=()=>{const y=scrollY;show('count',1);scrollTo(0,y)};
 function lot(e){let l=lots.find(l=>l.exp===e);if(!l){l={exp:e,packs:0,loose:0};lots.push(l);lots.sort((a,b)=>a.exp<b.exp?-1:1)}return l}
 function commit(rows,flag){
   const n0=cur,p=D.prev[n0];
@@ -168,16 +355,16 @@ function commit(rows,flag){
     send({kind:'rec',n:n0,rows,flag:''});
     const q=D.prev[n0]=p||{total:null,dates:[]},add=sum(rows,tube(n0).pack);q.dates=[...new Set([...q.dates,...rows.map(r=>r.exp)])].sort();if(q.total!=null)q.total+=add;q.got=(q.got||0)+add;
     show('rec');return order(n0,q.dates,'הסחורה נרשמה',()=>toast('מסודר. תודה!'),true)}
-  send({n:n0,rows,shot,secs:Math.round((Date.now()-t0)/1000),flag:flag||''});D.done[n0]={by:me,rows,shot,flag};draft=null;store.set('draft',null);
-  const n=next(n0),k=doneN(),go=()=>{n?openTube(n):show('home');PARTY[k]&&k<=D.tubes.length?party(k,PARTY[k]):toast(rnd(CHEER))};
+  send({n:n0,rows,shot,secs:Math.round((Date.now()-t0)/1000),flag:flag||''});D.done[n0]={by:me,rows,shot,flag};draft=null;store.set('draft',null);beep('good');
+  const n=next(n0),k=doneN(),go=()=>{n?openTube(n):show('home');PARTY[k]&&k<=D.tubes.length?party(k,PARTY[k]):toast(rnd(CHEER),1)};
   order(n0,rows.map(r=>r.exp),'רגע לפני הבאה',go)}
 /* תזכורת לסדר מישן לחדש, כשיש יותר מתאריך אחד */
 function order(n,dates,title,go,force){
   const all=[...new Set(dates)].sort(),bad=all.filter(e=>left(e)<0),ok=all.filter(e=>left(e)>=0);
   if(ok.length<2&&!bad.length&&!(force&&ok.length>1))return go();
   then=go;
-  sheet(`<h2>${title}</h2>${bad.length?`<p class="hott" style="font-size:19px;margin-top:12px">להוציא מהמדף, פג: ${bad.map(nice).join(', ')}</p>`:''}${ok.length>1?`<p style="font-size:19px;margin-top:12px">סדר את מבחנה ${n} מישן לחדש. מה שפג קודם עומד ראשון, כדי שייצא ראשון.</p><div class="line">${ok.map((e,i)=>`<div><small>${i?i===ok.length-1?'הכי מאחור':'אחריו':'מקדימה'}</small>${nice(e)}</div>`).join('')}</div>`:''}<button class="go" data-do="sorted">סידרתי</button>`)}
-function party(k,[h,p]){over.innerHTML=`<div class="party" role="dialog" aria-modal="true">${Array.from({length:26},(_,i)=>`<s style="left:${(i*37)%100}%;background:${col(i%32+1)};animation-delay:-${(i*0.41)%2.6}s"></s>`).join('')}<div class="big">${k}</div><h2>${h}</h2><p>${p}</p><button class="go" data-do="close" style="margin-top:14px;min-width:240px">ממשיכים</button></div>`}
+  sheet(`${ok.length>1?ART.sort:''}<h2>${title}</h2>${bad.length?`<p class="hott" style="font-size:19px;margin-top:12px">להוציא מהמדף, פג: ${bad.map(nice).join(', ')}</p>`:''}${ok.length>1?`<p style="font-size:19px;margin-top:12px">סדר את מבחנה ${n} מישן לחדש. מה שפג קודם עומד ראשון, כדי שייצא ראשון.</p><div class="line">${ok.map((e,i)=>`<div><small>${i?i===ok.length-1?'הכי מאחור':'אחריו':'מקדימה'}</small>${nice(e)}</div>`).join('')}</div>`:''}<button class="go" data-do="sorted">סידרתי</button>`)}
+function party(k,[h,p]){over.innerHTML=`<div class="party" role="dialog" aria-modal="true">${Array.from({length:26},(_,i)=>`<s style="left:${(i*37)%100}%;background:${col(i%32+1)};animation-delay:-${(i*0.41)%2.6}s"></s>`).join('')}<div class="big">${k}</div><h2>${h}</h2><p>${p}</p><button class="go" data-do="close" style="margin-top:14px;min-width:240px">ממשיכים</button></div>`;trDom(over);beep('good');tell()}
 /* שמירה עם בקרה: מול הצילום ומול הפעם הקודמת */
 function trySave(rows){
   const t=tube(cur),tot=sum(rows,t.pack),p=mode==='count'?D.prev[cur]:null,was=p&&p.total,seen=rows.reduce((a,l)=>a+(l.packs||0)+(l.loose?1:0),0),ask=[];
@@ -186,46 +373,64 @@ function trySave(rows){
   if(was!=null&&tot>was*1.5+t.pack*2)ask.push([`בפעם הקודמת היו ${was}, ועכשיו ${tot}. הגיעה סחורה, או שמשהו נספר פעמיים?`,'עלייה חדה']);
   if(!ask.length)return commit(rows,'');
   pick=()=>commit(rows,ask.map(a=>a[1]).join(', '));
-  sheet(`<h2>רגע, בוא נוודא</h2>${ask.map(a=>`<p style="font-size:19px;margin-top:12px">${a[0]}</p>`).join('')}<p></p><button class="go" data-do="close">אבדוק שוב</button><p></p><button class="wide" data-do="sure">בדקתי, זה נכון</button>`)}
-const err=e=>String(e&&e.message||e).replace(/^.*?Error: /,'');
+  beep('bad');sheet(`<h2>רגע, בוא נוודא</h2>${ask.map(a=>`<p style="font-size:19px;margin-top:12px">${a[0]}</p>`).join('')}<p></p><button class="go" data-do="recheck">אבדוק שוב</button><p></p><button class="wide" data-do="sure">בדקתי, זה נכון</button>`)}
+const err=e=>{const m=String(e&&e.message||e).replace(/^.*?Error: /,'');return m==='PIN'?'הקוד הוחלף. צא והיכנס עם הקוד החדש':m};
 /* למי לשלוח: מי שקבוע מסומן ונעול, השאר לבחירה, והבחירה נזכרת בטלפון */
 function who(next){after=next;const all=D.mails;to=to.filter(m=>all.some(x=>x.m.toLowerCase()===m&&!x.always));
   sheet(`<h2>למי לשלוח את ההמלצה?</h2>${all.map(x=>{const m=x.m.toLowerCase(),y=x.always||to.includes(m);return`<button class="mail ${y?'yes':''}" data-to="${esc(m)}" ${x.always?'disabled':''} aria-pressed="${y}"><i>${y?'✓':''}</i><span>${esc(x.m)}<small>${x.always?'מקבל תמיד, לתיעוד':y?'יקבל גם':'לחץ כדי לצרף'}</small></span></button>`}).join('')}
   <div class="addm"><input id="nm" type="email" inputmode="email" autocomplete="off" placeholder="מייל נוסף" aria-label="מייל נוסף"><button data-do="addmail">הוסף</button></div><button class="go" data-do="go2">שלח</button><p></p><button class="wide" data-do="close">עוד לא</button>`)}
-function sheet(h){over.innerHTML=`<div class="sheet"><div role="dialog" aria-modal="true">${h}</div></div>`}
+function sheet(h){over.innerHTML=`<div class="sheet"><div role="dialog" aria-modal="true">${hear()}${h}</div></div>`;trDom(over);tell()}
 function months(title,cb){const y=new Date().getFullYear();let yr=y+1;
   const draw=()=>sheet(`<h2>${title}</h2><div class="chips" style="margin-top:14px">${[y,y+1,y+2].map(v=>`<button data-yr="${v}" class="${v===yr?'on':''}">${v}</button>`).join('')}</div><div class="months">${MON.map((m,i)=>`<button data-mo="${i+1}">${m}<br><span class="mute">${i+1}</span></button>`).join('')}</div><button data-do="close" class="wide">ביטול</button>`);
   pick=(k,v)=>{if(k==='yr'){yr=v;draw()}else{pick=null;over.innerHTML='';cb(yr+'-'+String(v).padStart(2,'0'))}};draw()}
-const guide=start=>sheet(`<h2>ארבעה צעדים לכל מבחנה</h2><ol class="how"><li>מוציאים את כל האריזות מהמדף. גם אלה שמאחור.</li><li>מצלמים ישר ומקרוב, כשרואים את התוויות.</li><li>האפליקציה ממלאת תאריך וכמות. לא נקרא? רושמים ידנית. מסמנים כמה נשאר בחבילה הפתוחה.</li><li>מחזירים למדף מישן לחדש: מה שפג קודם עומד מקדימה.</li></ol><p class="mute">טעית? לוחצים על המבחנה בסטנד ומתקנים.</p><button class="go" data-do="${start?'begin':'close'}">${start?'הבנתי, קדימה':'סגור'}</button>`);
+const guide=start=>sheet(`<h2>כך סופרים כל מבחנה</h2><ol class="how">${[['out','מוציאים הכול מהמדף'],['cam','מצלמים את התוויות'],['full','בודקים כמה חבילות סגורות'],['open','מסמנים כמה נשאר בפתוחה'],['sort','מחזירים: מה שפג קודם, מקדימה']].map(([a,x])=>`<li>${ART[a]}<span>${x}</span></li>`).join('')}</ol><p class="mute">טעית? לוחצים על המבחנה בסטנד ומתקנים.</p><button class="go" data-do="${start?'begin':'close'}">${start?'הבנתי, קדימה':'סגור'}</button>`);
 /* צילום: מזהה מבחנה, תוקף וכמה אריזות רואים */
-async function photo(f){const st=$('#st'),n=cur;st.textContent='קורא את התוויות…';
+async function photo(f){const st=$('#st'),n=cur;st.textContent=T('רגע, קורא…');reading=true;
   let r;try{if(!zx)throw 0;r=await scan(f)}catch(e){r=null}
+  reading=false;
   if(cur!==n||!$('#cam'))return;
-  if(!r){note='הצילום לא נקרא. לא נורא, רושמים ידנית כאן למטה: תאריך, חבילות, ומה שבפתוחה.';return redraw()}
+  if(!r){note='הצילום לא נקרא. צלם שוב, או רשום ביד.';beep('bad');redraw();return tell()}
   const mine=r.filter(x=>x.tubes.includes(n)),other=r.filter(x=>x.tubes.length&&!x.tubes.includes(n));
-  if(!mine.length){note=other.length?`עצור! בצילום זו מבחנה ${other[0].tubes.join(' או ')}, ואתה במבחנה ${n}.`:'לא רואים ברקוד. אפשר לצלם שוב מקרוב, או לרשום ידנית כאן למטה.';return redraw()}
-  const said=[];let nod=0;
+  if(!mine.length){note=other.length?`עצור! בצילום זו מבחנה ${other[0].tubes.join(' או ')}, ואתה במבחנה ${n}.`:'לא רואים ברקוד. צלם שוב מקרוב, או רשום ביד.';beep('bad');redraw();return tell()}
+  stage='full';const said=[];let nod=0;
   mine.forEach(x=>{shot+=x.labels;if(x.exp){lot(x.exp).packs+=x.labels;said.push(`${x.labels===1?'אריזה אחת':x.labels+' אריזות'}, ${nice(x.exp)}`)}else nod+=x.labels});
-  const fin=()=>{note=`מצאתי: ${said.join('. ')}. יש פתוחה? הורד אותה מהמלאות וסמן כמה נשאר.${other.length?` שים לב, רואים גם מבחנה ${other[0].tubes[0]}.`:''}`;keep();redraw()};
+  const fin=()=>{note=`מצאתי: ${said.join('. ')}. יש פתוחה? הורד אותה מכאן. נרשום אותה בצעד הבא.${other.length?` שים לב, רואים גם מבחנה ${other[0].tubes[0]}.`:''}`;keep();redraw();beep('good');tell()};
   if(nod){const w=nod===1?'אריזה אחת':nod+' אריזות';
     if(lots.length===1&&!lots[0].packs){lots[0].packs+=nod;said.push(`${w}. ודא שכתוב ${nice(lots[0].exp)}`);fin()}
     else{note=`מצאתי ${w}. בתווית הזאת התאריך לא בברקוד.`;redraw();months('זיהיתי '+w+'. מה התוקף?',e=>{lot(e).packs+=nod;said.push(`${w}, ${nice(e)}`);fin()})}}
   else fin()}
 const acts={
+  say(){if(said.length)return hush();speak(words())},
+  voice(){sheet(`<h2 style="margin-bottom:12px">שפה וקול</h2>${langs()}<button class="mail opt ${snd?'yes':''}" data-do="tsnd" aria-pressed="${!!snd}"><i>${snd?'✓':''}</i><span>צליל בכל לחיצה</span></button><button class="mail opt ${auto?'yes':''}" data-do="tauto" aria-pressed="${!!auto}"><i>${auto?'✓':''}</i><span>להקריא לבד בכל מסך<small>בלי ללחוץ על השמע</small></span></button><p></p><button class="go" data-do="close">סגור</button>`)},
+  tsnd(){snd=snd?0:1;store.set('snd',snd);beep('tap');acts.voice()},
+  tauto(){auto=auto?0:1;store.set('auto',auto);acts.voice()},
+  async boss(){if(D.mgr){mp=pin;return board()}if(mp)return board();sheet('<h2>קוד מנהל</h2><p></p><input id="bc" inputmode="numeric" autocomplete="off" aria-label="קוד מנהל"><p></p><button class="go" data-do="bin">כניסה</button><p></p><button class="wide" data-do="close">ביטול</button>')},
+  async bin(b){mp=$('#bc').value.trim();b.disabled=true;if(!await board())b.disabled=false},
+  async bload(b){const t=bt,r=br;b.disabled=true;if(await board()){bt=t;br=r;show('board')}else show('home')},
+  bback(){show('board')},
+  async codes(b){const a=$('#c1').value.trim(),c=$('#c2').value.trim();if(!a&&!c)return toast('הקלד קוד חדש');b.disabled=true;
+    try{await call('apiCodes',mp,a,c);if(c){if(D.mgr)pin=c;mp=c}if(a&&!D.mgr)pin=a;store.set('pin',pin);show('board');toast('הקוד הוחלף. רשום אותו לעצמך')}catch(e){b.disabled=false;toast(err(e))}},
+  oset(b){const v=$('#ou').value.trim();if(!/^\d{1,5}$/.test(v))return toast('רשום מספר');b.disabled=true;mark([{n:pick,units:+v}]).then(()=>{b.disabled=false})},
+  cal(){const d=nextDay(),e=new Date(+d+36e5),z=x=>x.getFullYear()+[x.getMonth()+1,x.getDate()].map(v=>String(v).padStart(2,'0')).join('')+'T'+String(x.getHours()).padStart(2,'0')+'0000',t=T('ספירת מבחנות')+', '+d.toLocaleDateString(locale(),{weekday:'long',day:'numeric',month:'numeric'}),y=x=>new Date(x.getFullYear(),x.getMonth(),x.getDate()-1,x.getHours()),u=/github\.io$/.test(location.hostname)?location.origin+location.pathname:'';
+    if(/iPhone|iPad|Macintosh/.test(navigator.userAgent)){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//tubes//he','BEGIN:VEVENT','UID:'+z(d)+'@tubes','DTSTAMP:'+z(new Date()),'DTSTART:'+z(d),'DTEND:'+z(e),'SUMMARY:'+t,'DESCRIPTION:'+u,'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+t,'TRIGGER:-P1D','END:VALARM','BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+t,'TRIGGER:PT0M','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n')],{type:'text/calendar'}));a.download='tubes.ics';a.click()}
+    else window.open('https://calendar.google.com/calendar/render?action=TEMPLATE&ctz=Asia/Jerusalem&text='+encodeURIComponent(t)+'&dates='+z(y(d))+'/'+z(y(e))+'&recur=RRULE:FREQ%3DDAILY;COUNT%3D2'+'&details='+encodeURIComponent(u),'_blank','noopener')},
   async login(b){pin=$('#code').value.trim();b.disabled=true;if(await load())store.set('pin',pin)},
   sorted(){const f=then;then=null;over.innerHTML='';f&&f()},
   close(){over.innerHTML='';pick=after=null},sure(){const f=pick;pick=null;over.innerHTML='';f()},
   how(){guide(false)},
   start(){if(D.round)return openTube(next(0));if(store.get('seen',0))return acts.begin();guide(true)},
   async begin(){store.set('seen',1);over.innerHTML='';try{if(!D.round)D=await call('apiStart',pin,me);openTube(next(0))}catch(e){toast('לא הצלחתי להתחיל. בדוק חיבור ונסה שוב')}},
+  toopen(){if(reading)return toast('רגע, קורא את הצילום');if(!lots.length)return toast('קודם בחר תאריך');note='';go2('open')},
+  recheck(){pick=null;go2('full')},
   addlot(){months('מה התוקף על האריזה?',e=>{const l=lot(e);if(!l.packs&&!l.loose)l.packs=1;keep();redraw()})},
-  save(){const r=lots.filter(l=>l.packs||l.loose);if(!r.length)return toast(mode==='rec'?'רשום כמה הגיע':'אין כמות. אם נגמר, לחץ "אין במלאי"');trySave(r)},
+  save(){const r=lots.filter(l=>l.packs||l.loose);if(!r.length)return toast(mode==='rec'?'רשום כמה הגיע':'אין כמות. אם המדף ריק, חזור אחורה ולחץ "המדף ריק"');trySave(r)},
   none(){if(lots.some(l=>l.packs||l.loose))return toast('רשומה כמות. אפס אותה קודם');trySave([])},
   check(){if(queue.length){flush();return toast('עוד רגע, שומר נתונים')}
     /* עד שתי מבחנות: קודם אלה עם פער, ואז אלה שלא צולמו */
     if(!checks.length&&!back.length)back=D.tubes.filter(t=>D.done[t.n].rows.length&&(D.done[t.n].flag||!D.done[t.n].shot)).sort((a,b)=>(D.done[b.n].flag?1:0)-(D.done[a.n].flag?1:0)||Math.random()-.5).slice(0,2).map(t=>t.n);
     back.length?show('check'):who('finish')},
   again(){const v=$('#again').value.trim();if(!/^\d{1,5}$/.test(v))return toast('רשום מספר');
+    if(!back.length)return who('finish');
     const n=back[0],was=sum(D.done[n].rows,tube(n).pack);checks.push({n,was,again:+v});back.shift();
     if(Math.abs(was- +v)>Math.max(5,was*.1)){toast(`קודם רשמת ${was}. נספור שוב את זו`);return openTube(n)}
     toast('בול! אתה מדויק');back.length?show('check'):who('finish')},
@@ -241,10 +446,15 @@ const acts={
 };
 document.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(d.lang){const open=!!over.firstElementChild;lang=d.lang;store.set('lang',lang);setLang();const typed=$('#code')&&$('#code').value;show(view,1);if(typed)$('#code').value=typed;return open?acts.voice():0}
+  if(d.st)return go2(d.st);
   if(d.do)return acts[d.do](b);if(d.go){after=null;return show(d.go)}
   if(d.to){to=to.includes(d.to)?to.filter(m=>m!==d.to):[...to,d.to];return who(after)}
   if(d.mact){const x=D.mails[+d.i];pick=[d.mact,x.m];return sheet(`<h2>קוד מנהל</h2><p class="mute" style="margin-top:8px">${d.mact==='remove'?'למחוק את':d.mact==='always'?'יקבל תמיד:':'יקבל רק כשבוחרים:'} ${esc(x.m)}</p><input id="mc" inputmode="numeric" autocomplete="off" aria-label="קוד מנהל"><p></p><button class="go" data-do="mcode">אישור</button><p></p><button class="wide" data-do="close">ביטול</button>`)}
-  if(d.me){me=d.me;store.set('me',me);return show('home')}
+  if(d.bt){bt=d.bt;return show('board')}if(d.br){br=+d.br;return show('board')}if(d.bn){bn=+d.bn;return show('btube')}
+  if(d.oall)return mark(B.rounds.filter(r=>r.closed)[br].orders.filter(o=>!o.ordered&&tube(o.n).sup===d.oall).map(o=>({n:o.n,units:o.units})));
+  if(d.one){const o=B.rounds.filter(r=>r.closed)[br].orders.find(o=>o.n===+d.one);sheet(`<h2>מבחנה ${o.n}: כמה הזמנת?</h2><p class="mute" style="margin-top:8px">הומלץ ${num(o.units)} יחידות. 0 מבטל את הסימון.</p><input id="ou" inputmode="numeric" value="${o.ordered||o.units}" aria-label="יחידות שהוזמנו"><p></p><button class="go" data-do="oset">שמור</button><p></p><button class="wide" data-do="close">ביטול</button>`);pick=o.n;return}
+  if(d.me){me=d.me;store.set('me',me);call('apiEnter',pin,me).catch(()=>{});return show('home')}
   if(d.n)return D.end&&!D.round?null:openTube(+d.n);
   if(d.inc||d.dec){const l=lots[+(d.inc??d.dec)];l.packs=Math.max(0,(l.packs||0)+(d.inc?1:-1));keep();return redraw()}
   if(d.r)return openRec(+d.r);
@@ -255,8 +465,9 @@ document.addEventListener('change',e=>{if(e.target.id==='cam'&&e.target.files[0]
 document.addEventListener('input',e=>{const t=e.target;if(t.dataset.f){const v=t.value.replace(/\D/g,'').slice(0,4);t.value=v;lots[+t.dataset.i][t.dataset.f]=+v||0;keep();$('#tot').textContent=sum(lots,tube(cur).pack)}});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='code')acts.login($('.go'))});
 async function load(){
-  try{D=await call('apiInit',pin);joke=Math.floor(Math.random()*D.jokes.length);queue.forEach(q=>{if(D.round&&q.round===D.round.id)D.done[q.n]={by:q.worker,rows:q.rows,shot:q.shot,flag:q.flag}});show(me&&D.workers.includes(me)?'home':'who');flush();return true}
-  catch(e){const m=String(e&&e.message||e);if(/PIN/.test(m)){const had=pin;show('pin');if(had)toast('הקוד לא נכון')}else app.innerHTML='<div class="head"><h1>אין חיבור</h1><p>בדוק אינטרנט. מה שלא נשלח שמור בטלפון.</p></div><div class="pad"><button class="go" data-do="retry">לנסות שוב</button></div>';return false}}
+  try{D=await call('apiInit',pin);joke=Math.floor(Math.random()*D.jokes.length);queue.forEach(q=>{if(D.round&&q.round===D.round.id)D.done[q.n]={by:q.worker,rows:q.rows,shot:q.shot,flag:q.flag}});if(me&&D.workers.includes(me)){call('apiEnter',pin,me).catch(()=>{});show('home')}else show('who');flush();return true}
+  catch(e){const m=String(e&&e.message||e);if(/PIN/.test(m)){const had=pin;show('pin');if(had)toast('הקוד לא נכון')}else app.innerHTML='<div class="head"><h1>אין חיבור</h1><p>בדוק אינטרנט. מה שלא נשלח שמור בטלפון.</p></div><div class="pad"><button class="go" data-do="retry">לנסות שוב</button></div>';view='';trDom(app);return false}}
+setLang();trDom(app);
 load();
 }
 </script></body></html>
